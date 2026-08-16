@@ -3,5 +3,13 @@ This is a mock project to practice git skills.
 
 ## Setup Instructions
 
-### Prerequisites
+### 0. Prerequisites
 To run this project, you will need a C++ compiler installed on your system (such as `g++` or `clang++`).
+
+### 1. Clone the Repository
+Open your terminal and run the following commands:
+```bash
+git clone https://github.com/git-adityamishra/student-portal.git
+
+cd student-portal
+
