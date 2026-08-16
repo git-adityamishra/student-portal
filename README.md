@@ -26,3 +26,6 @@ Once compiled, you can start the application by running:
 ## Project Structure 
 * `main.cpp`: The main entry point of the student portal application.
 * `README.md`: Project documentation and setup guide.
+
+## Usage
+Upon running the program, follow the on-screen terminal prompts to navigate through the student portal features.
