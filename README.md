@@ -23,3 +23,6 @@ Once compiled, you can start the application by running:
 ```bash
 ./portal
 ```
+## Project Structure 
+* `main.cpp`: The main entry point of the student portal application.
+* `README.md`: Project documentation and setup guide.
