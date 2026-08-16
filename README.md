@@ -8,8 +8,16 @@ To run this project, you will need a C++ compiler installed on your system (such
 
 ### 1. Clone the Repository
 Open your terminal and run the following commands:
+
 ```bash
 git clone https://github.com/git-adityamishra/student-portal.git
 
 cd student-portal
+```
 
+### 2. Compile the Code
+Use your C++ compiler to build the executable. For example, using `g++`:
+
+```bash
+g++ main.cpp -o portal
+```
