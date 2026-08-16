@@ -1,5 +1,5 @@
 # Student Portal
-This is a mock project to practice git skills.
+This project is a practice repository designed to develop and demonstrate proficiency with Git version control workflows.
 
 ## Setup Instructions
 
