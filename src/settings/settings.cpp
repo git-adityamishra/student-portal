@@ -1,1 +1,2 @@
 class Settings {};
+void toggleTheme() {}
